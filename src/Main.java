@@ -1,5 +1,5 @@
 public class Main {
-    static public void szyfKwadratowy(String tekst){
+    static public String szyfKwadratowy(String tekst){
         int dlugoscBoku = 1;
         String tekstDoKwadratu = tekst;
         String tekstZaszyfrowany = "";
@@ -18,10 +18,10 @@ public class Main {
             }
         }
 
-        System.out.println(tekstZaszyfrowany);
+        return tekstZaszyfrowany;
     }
     public static void main(String[] args) {
-        szyfKwadratowy("informatyka");
+        System.out.println( szyfKwadratowy("informatyka") );
 
     }
 }
